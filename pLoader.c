@@ -43,8 +43,6 @@ static void xor_decode_bytes(unsigned char* out, const unsigned char* in,
         vout[i] = (unsigned char)(vin[i] ^ k);
 }
 
-/* ============================================== */
-
 __declspec(noinline)
 static int __cdecl _build_seed(void)
 {
@@ -216,7 +214,7 @@ int main(void) {
 
     _warmup_ui_imports();
 
-    /* === XOR: decode URL + RC4 key === */
+    // Decode XOR
     wchar_t url[256];
     xor_decode_wstr(url, 256, enc_url, XOR_KEY);
 
