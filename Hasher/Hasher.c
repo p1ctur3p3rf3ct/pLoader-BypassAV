@@ -60,6 +60,7 @@ int main(void)
     printf("#define %s%s \t0x%0.8X \n", "NtProtectVirtualMemory", STR, MHASH("NtProtectVirtualMemory"));
     printf("#define %s%s \t0x%0.8X \n", "NtCreateThreadEx", STR, MHASH("NtCreateThreadEx"));
     printf("#define %s%s \t0x%0.8X \n", "NtWaitForSingleObject", STR, MHASH("NtWaitForSingleObject"));
+    printf("#define %s%s \t0x%0.8X \n", "pNtClose", STR, MHASH("pNtClose"));
 
     return 0;
 }
