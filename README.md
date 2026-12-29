@@ -43,6 +43,8 @@ key = b"Sup333RStr0ngK333y"
 This project is intended solely for educational and research purposes and must not be used for any illegal or unauthorized activities. If personal use violates security laws, the consequences are not attributable to any specific individual.
 ### Reference
 https://www.ired.team/offensive-security/defense-evasion/windows-api-hashing-in-malware
+
 https://github.com/manesec/shellcodeloader4mane
+
 https://github.com/Maldev-Academy/ApiHashing
 
