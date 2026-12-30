@@ -1,4 +1,4 @@
-# pLoader-BypassAV
+# Loader-BypassAV
 loader written in C bypasses most antivirus programs.
 
 https://github.com/user-attachments/assets/718b330c-95d3-4323-9f75-6fbcee952c27
