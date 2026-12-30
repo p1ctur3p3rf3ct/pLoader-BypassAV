@@ -16,7 +16,7 @@ PS Z:\maldev\RC4 Ecrypt> .\encode.exe .\calc.bin .\calc_enc.bin
 [+] Read 276 bytes from .\calc.bin
 [+] Wrote 276 bytes to .\calc_enc.bin
 ```
-### Replace the bytes in this section of code
+### Replace the shellcode bytes in this section of the code
 `pLoader.c`
 ```
     pBytes = (PBYTE)LocalAlloc(LPTR, 276); // <- your shellcode bytes 
